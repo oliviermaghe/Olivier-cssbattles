@@ -232,7 +232,7 @@
 <li><a href="./Daily%20Targets/2026-11-26/">Nov 26, 2026</a> (208 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-27/">Nov 27, 2026</a> (149 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-28/">Nov 28, 2026</a> (155 Characters)</li>
-<li><a href="./Daily%20Targets/2026-11-29/">Nov 29, 2026</a> (162 Characters)</li>
+<li><a href="./Daily%20Targets/2026-11-29/">Nov 29, 2026</a> (155 Characters)</li>
 </ul>
 </details>
 </li>
