@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T05:15:07.887Z",
+  "updatedAt": "2026-12-01T05:08:51.113Z",
   "videos": {
+    "vZUL2gpDIWTYD0imDvcJ": {
+      "date": "2026-11-30",
+      "videoId": "E5EDQnWGNIg",
+      "url": "https://youtu.be/E5EDQnWGNIg",
+      "title": "Nov 30, 2026: Eye Between Bars, 127 chars by Benjamin Tordjman – CSS Battle decoded",
+      "author": "Benjamin Tordjman",
+      "chars": 127
+    },
     "ldMDRGZ78mdN16SGyFSh": {
       "date": "2026-11-29",
       "videoId": "cDGJibYFsz8",
