@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:32:48.146Z",
+  "updatedAt": "2026-12-01T05:45:28.987Z",
   "videos": {
     "vZUL2gpDIWTYD0imDvcJ": {
       "date": "2026-11-30",
@@ -224,6 +224,14 @@
       "title": "November 3, 2026: Zigzag Tower, 157 chars by Vegy – CSS Battle decoded",
       "author": "Vegy",
       "chars": 157
+    },
+    "yqo0rTLub7PXnnSupZQT": {
+      "date": "2026-11-02",
+      "videoId": "7UCVOsTWCeo",
+      "url": "https://youtu.be/7UCVOsTWCeo",
+      "title": "November 2, 2026: Nested Corners, 112 chars by koda_pig – CSS Battle decoded",
+      "author": "koda_pig",
+      "chars": 112
     }
   }
 }
