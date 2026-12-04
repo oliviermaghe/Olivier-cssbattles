@@ -23,13 +23,14 @@ Challenge: <https://cssbattle.dev/play/exF290cSoUPfl49RUDPM>
 
 ```html
 <style>
-  * {
+  & {
 background:radial-gradient(
   1q,#C46161 40px,#DFDCA3 0 85px,#474141 0 115px,#DFDCA3
 );
     *{
-  scale:9.4 1.9;
-      margin:0 198.4;
+  background:#C46161;
+      margin:30 185;
+      border-block:45px solid #DFDCA3;
       
     }
 ```
