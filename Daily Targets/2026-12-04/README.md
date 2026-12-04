@@ -22,15 +22,5 @@ Challenge: <https://cssbattle.dev/play/exF290cSoUPfl49RUDPM>
 ## Code
 
 ```html
-<style>
-  & {
-background:radial-gradient(
-  1q,#C46161 40px,#DFDCA3 0 85px,#474141 0 115px,#DFDCA3
-);
-    *{
-  background:#C46161;
-      margin:30 185;
-      border-block:45px solid #DFDCA3;
-      
-    }
+<style>*{*{font:200%a;margin:-5 185;border-block:5ch solid#dfdca3}background:radial-gradient(1Q,#c46161 5ch,#dfdca3 0 85px,#474141 0 115px,#dfdca3
 ```
