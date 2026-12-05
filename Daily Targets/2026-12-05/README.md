@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/VG32AITqWJtICV10YUPG>
 ## Code
 
 ```html
-<style>&{background:conic-gradient(at 5ch 5ch,#3A2568 75%,#9D92C8 0)11q 11q/85%60vw;*{margin:10;background:conic-gradient(at 50vh 25vw,#9D92C8 75%,#0000 0)0 0/230px 45vw
+<style>&{background:conic-gradient(at 5ch 5ch,#3a2568 75%,#9d92c8 0)11Q 11Q/85%60vw;*{margin:10;background:#9D92C8;corner-shape:notch;border-radius:50vh/25vw
 ```
