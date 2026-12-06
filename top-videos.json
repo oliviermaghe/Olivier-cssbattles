@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-05T02:12:45.467Z",
+  "updatedAt": "2026-12-06T02:11:55.692Z",
   "videos": {
+    "VG32AITqWJtICV10YUPG": {
+      "date": "2026-12-05",
+      "videoId": "IlkOQXlZTwk",
+      "url": "https://youtu.be/IlkOQXlZTwk",
+      "title": "December 5, 2026: Cross and Corners, 110 chars by Evan Liomain – CSS Battle decoded",
+      "author": "Evan Liomain",
+      "chars": 110
+    },
     "exF290cSoUPfl49RUDPM": {
       "date": "2026-12-04",
       "videoId": "qk6migfALDU",
