@@ -247,7 +247,7 @@
 <li><a href="./Daily%20Targets/2026-12-04/">Dec 4, 2026</a> (118 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-05/">Dec 5, 2026</a> (149 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-06/">Dec 6, 2026</a> (138 Characters)</li>
-<li><a href="./Daily%20Targets/2026-12-07/">Dec 7, 2026</a> (168 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-07/">Dec 7, 2026</a> (138 Characters)</li>
 </ul>
 </details>
 </li>

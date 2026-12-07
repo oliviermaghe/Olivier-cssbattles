@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO>
 ## Code
 
 ```html
-<dt><dl><p><style>&{background:#ed6a9d;rotate:45deg;*{offset:ray(0deg);border-radius:1in;height:50;width:50;box-shadow:58Q 0 0 5Q#605ba5;clip-path:rect(-60%160%160%-60%
+<dt><dl><p><style>&{background:#ed6a9d;rotate:45deg;*{border-radius:0 0 1in 1in;height:30;width:60;box-shadow:0-5ch#605ba5;offset:ray(0deg
 ```
