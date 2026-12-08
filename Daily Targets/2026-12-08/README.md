@@ -1,0 +1,26 @@
+# Daily Target — Dec 8, 2026
+
+Challenge: <https://cssbattle.dev/play/lNl7QoH5MMY4Q3hWlOAV>
+
+## Result
+
+<table>
+	<tr>
+		<th width="50%">User Submission</th>
+		<th width="50%">Target</th>
+	</tr>
+	<tr>
+		<td width="50%" align="center">
+			<img src="./user.png" alt="User Submission" width="100%">
+		</td>
+		<td width="50%" align="center">
+			<img src="./target.png" alt="Target" width="100%">
+		</td>
+	</tr>
+</table>
+
+## Code
+
+```html
+<style>*{border:solid#6dbab7;border-width:100 40;background:conic-gradient(at 5em 53Q,#fff 75%,#6159c6 0)11Q 26Q/55vw;*{margin:20 120;border-width:20 0;font:0%a
+```
