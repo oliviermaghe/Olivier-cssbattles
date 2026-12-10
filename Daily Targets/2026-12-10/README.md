@@ -24,17 +24,17 @@ Challenge: <https://cssbattle.dev/play/hfkmT2JB7j7guGAECryo>
 ```html
 <style>
 * {
-  border-inline: 30px solid #469dba;
-  margin: 0 150 180 -30;
+  box-shadow:30px 0 #469dba;
+  margin: 0 180 45% 0;
   * {
     scale: -1;
-    margin: 180 -210 -180 150;
+    margin: 180 -180 -180 180;
   }
   background: no-repeat #fade8b
     radial-gradient(
-      1Q at 77% 100%,
-      transparent 50px,
-      #469dba 0 80px,
+      1Q at 170px 100%,
+      transparent 53q,
+      #469dba 0 5pc,
       transparent
     );
 }
