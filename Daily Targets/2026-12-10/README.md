@@ -32,7 +32,7 @@ Challenge: <https://cssbattle.dev/play/hfkmT2JB7j7guGAECryo>
   }
   background: no-repeat #fade8b
     radial-gradient(
-      1Q at 170px 100%,
+      1Q at 180q 100%,
       transparent 53q,
       #469dba 0 5pc,
       transparent
