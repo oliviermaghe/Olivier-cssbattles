@@ -24,8 +24,8 @@ Challenge: <https://cssbattle.dev/play/hfkmT2JB7j7guGAECryo>
 ```html
 <style>
 * {
-  box-shadow:30px 0 #469dba;
-  margin: 0 180 45% 0;
+  box-shadow:32q 0 #469dba;
+  margin: 0 45% 45% 0;
   * {
     scale: -1;
     margin: 180 -180 -180 180;
