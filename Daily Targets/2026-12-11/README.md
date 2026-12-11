@@ -22,16 +22,5 @@ Challenge: <https://cssbattle.dev/play/KdtHCPumGGEoC0FqVqyf>
 ## Code
 
 ```html
-<style>
-* {
-  rotate:45deg;
-  border:60px solid #E3516E;
-  margin:90 140;
-  background: #1D2C3F;
-  * {
-    border:10px solid #F5D6B4;
-    margin: -150 -10
-  }
-}
-</style>
+<style>*{rotate:45deg;color:E3516E;border:21em solid;font:18%a;margin:90 140;background:#1D2C3F;*{color:F5D6B4;margin:-150-10
 ```
