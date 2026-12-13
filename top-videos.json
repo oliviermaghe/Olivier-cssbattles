@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-12T02:13:08.587Z",
+  "updatedAt": "2026-12-13T02:11:07.360Z",
   "videos": {
+    "v1xh6eDh2X5hTo1t4rGM": {
+      "date": "2026-12-12",
+      "videoId": "817gWYXVUuE",
+      "url": "https://youtu.be/817gWYXVUuE",
+      "title": "December 12, 2026: Three Squares, 121 chars by Evan Liomain – CSS Battle decoded",
+      "author": "Evan Liomain",
+      "chars": 121
+    },
     "KdtHCPumGGEoC0FqVqyf": {
       "date": "2026-12-11",
       "videoId": "LgXNwV5HpQc",
