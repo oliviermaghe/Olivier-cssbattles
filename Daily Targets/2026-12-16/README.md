@@ -22,10 +22,10 @@ Challenge: <https://cssbattle.dev/play/cgq4W0qqi2TV7lAnuSYk>
 ## Code
 
 ```html
-<style>
+<style>/* try 166 chars */
 & {
   color:D9D9D9;
-  box-shadow:-25vw 25vw,25vw -25vw;
+  box-shadow:-99px 99px,99px -99px;
   rotate:45deg;
   margin:120 170;
   background: #2F2F2F;
