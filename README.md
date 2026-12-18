@@ -18,7 +18,7 @@
 </li>
 </ul>
 
-### Daily Targets (184)
+### Daily Targets (185)
 
 <ul>
 <li>
@@ -239,7 +239,7 @@
 </li>
 <li>
 <details>
-<summary><strong>December 2026 (16/18+)</strong></summary>
+<summary><strong>December 2026 (17/18+)</strong></summary>
 
 <ul>
 <li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (108 Characters)</li>
@@ -255,6 +255,7 @@
 <li><a href="./Daily%20Targets/2026-12-11/">Dec 11, 2026</a> (125 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-12/">Dec 12, 2026</a> (129 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-13/">Dec 13, 2026</a> (136 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-14/">Dec 14, 2026</a> (117 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-16/">Dec 16, 2026</a> (163 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-17/">Dec 17, 2026</a> (101 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-18/">Dec 18, 2026</a> (139 Characters)</li>
