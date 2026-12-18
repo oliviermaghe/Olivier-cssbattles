@@ -18,7 +18,7 @@
 </li>
 </ul>
 
-### Daily Targets (186)
+### Daily Targets (187)
 
 <ul>
 <li>
@@ -203,7 +203,7 @@
 </li>
 <li>
 <details>
-<summary><strong>November 2026 (28/30)</strong></summary>
+<summary><strong>November 2026 (29/30)</strong></summary>
 
 <ul>
 <li><a href="./Daily%20Targets/2026-11-01/">Nov 1, 2026</a> (245 Characters)</li>
@@ -222,6 +222,7 @@
 <li><a href="./Daily%20Targets/2026-11-14/">Nov 14, 2026</a> (170 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-15/">Nov 15, 2026</a> (206 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-16/">Nov 16, 2026</a> (182 Characters)</li>
+<li><a href="./Daily%20Targets/2026-11-17/">Nov 17, 2026</a> (123 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-18/">Nov 18, 2026</a> (210 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-19/">Nov 19, 2026</a> (186 Characters)</li>
 <li><a href="./Daily%20Targets/2026-11-20/">Nov 20, 2026</a> (158 Characters)</li>
