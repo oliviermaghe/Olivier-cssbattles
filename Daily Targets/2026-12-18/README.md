@@ -22,22 +22,5 @@ Challenge: <https://cssbattle.dev/play/2GK2p0JXjUkAQrbgcPMv>
 ## Code
 
 ```html
-<p>
-<style>
-* {
-  border: 27q solid#FDF0D5;
-  border-radius: 1in;
-  background: #d62828;
-  * {
-    margin: -50 10;
-    * {
-      margin: 35 -75;
-    }
-  }
-}
-& {
-  margin: 65 165;
-  border-width: 50 0;
-}
-</style>
+<p><style>*{border:27Q solid#fdf0d5;border-radius:1in;background:#d62828;*{margin:-50 10;*{margin:35-75}}}&{margin:65 165;border-width:50 0
 ```
