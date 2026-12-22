@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/9NDyNWvPuXKy8G4LgbGb>
 ## Code
 
 ```html
-<style>*{margin:110 50%50%120;border-radius:1in 1in 0 0;color:355070;box-shadow:-5pc 0,5pc 0;*{background:#c4b365;margin:40-80-80 80;scale:-1
+<style>*{margin:110 30%0 40;border-top:5pc dotted#355070;background:#C4B365;*{margin:-80;clip-path:inset(5ch 0 0 5pc
 ```
