@@ -27,9 +27,9 @@ Challenge: <https://cssbattle.dev/play/9l2L69oWGAtfQHVcms9f>
   border-radius: 1in;
   color:e38f66;
   box-shadow:
-    63q 0 0 30px #fff,
-    0 0 0 30px,
-    -63q 0 0 30px #fff,
+    63q 0 0 32q #fff,
+    0 0 0 32q,
+    -63q 0 0 32q #fff,
     0 0 0 9in;
   margin: 130 180;
   background: #2f2f2f;
