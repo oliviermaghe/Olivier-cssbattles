@@ -25,11 +25,12 @@ Challenge: <https://cssbattle.dev/play/9l2L69oWGAtfQHVcms9f>
 <style>
 & {
   border-radius: 1in;
+  color:e38f66;
   box-shadow:
-    60px 0 0 30px #fff,
-    0 0 0 30px #e38f66,
-    -60px 0 0 30px #fff,
-    0 0 0 9in #e38f66;
+    63q 0 0 30px #fff,
+    0 0 0 30px,
+    -63q 0 0 30px #fff,
+    0 0 0 9in;
   margin: 130 180;
   background: #2f2f2f;
 }
