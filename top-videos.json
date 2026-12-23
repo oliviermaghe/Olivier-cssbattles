@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T02:12:16.938Z",
+  "updatedAt": "2026-12-23T02:14:05.131Z",
   "videos": {
+    "9NDyNWvPuXKy8G4LgbGb": {
+      "date": "2026-12-22",
+      "videoId": "g4qjGmAiiYQ",
+      "url": "https://youtu.be/g4qjGmAiiYQ",
+      "title": "December 22, 2026: Half Circle Wave, 100 chars by Evan Liomain – CSS Battle decoded",
+      "author": "Evan Liomain",
+      "chars": 100
+    },
     "qZiq7Rb7W0KAGQbZ2llA": {
       "date": "2026-12-21",
       "videoId": "a2DENEC6eZk",
