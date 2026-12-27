@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/270>
 ## Code
 
 ```html
-<dl><p><style>&{zoom:10;background:#023E8A;*{offset:ray(30deg);width:16;height:3;border-inline:dotted#CAF0F8;background:radial-gradient(1cm,#023E8A 4%,#CAF0F8 0 8%,#0000 0),50%/105%2px space image(#CAF0F8
+<dl><p><style>&{background:#023E8A;*{offset:ray(30deg);width:160;height:30;border-inline:8mm dotted#CAF0F8;background:radial-gradient(8mm,#023E8A 50%,#CAF0F8 0 99%,#0000),50%/105%5vw space image(#CAF0F8
 ```
