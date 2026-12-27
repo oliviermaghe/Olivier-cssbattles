@@ -22,7 +22,7 @@
 
 <ul>
 <li><a href="./Battles/Battle%20%2341/%23270.%20Snowflake/">#270. Snowflake</a> (204 Characters)</li>
-<li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (377 Characters)</li>
+<li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (291 Characters)</li>
 </ul>
 </details>
 </li>
