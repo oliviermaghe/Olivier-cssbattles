@@ -3,7 +3,7 @@
 <!-- CSSHUB:README-START -->
 ## CssHub challenge index
 
-### Battles (3)
+### Battles (4)
 
 <ul>
 <li>
@@ -18,9 +18,10 @@
 </li>
 <li>
 <details>
-<summary><strong>Battle #41 (1)</strong></summary>
+<summary><strong>Battle #41 (2)</strong></summary>
 
 <ul>
+<li><a href="./Battles/Battle%20%2341/%23270.%20Snowflake/">#270. Snowflake</a> (204 Characters)</li>
 <li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (377 Characters)</li>
 </ul>
 </details>
