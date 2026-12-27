@@ -3,7 +3,7 @@
 <!-- CSSHUB:README-START -->
 ## CssHub challenge index
 
-### Battles (2)
+### Battles (3)
 
 <ul>
 <li>
@@ -13,6 +13,15 @@
 <ul>
 <li><a href="./Battles/Battle%20%2340/%23262.%20Pinwheel/">#262. Pinwheel</a> (190 Characters)</li>
 <li><a href="./Battles/Battle%20%2340/%23263.%20Celtic%20Knot/">#263. Celtic Knot</a> (549 Characters)</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Battle #41 (1)</strong></summary>
+
+<ul>
+<li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (382 Characters)</li>
 </ul>
 </details>
 </li>
