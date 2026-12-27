@@ -21,7 +21,7 @@
 <summary><strong>Battle #41 (1)</strong></summary>
 
 <ul>
-<li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (382 Characters)</li>
+<li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (377 Characters)</li>
 </ul>
 </details>
 </li>
