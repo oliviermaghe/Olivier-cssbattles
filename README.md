@@ -25,7 +25,7 @@ _+ means this battle may receive more targets._
 <ul>
 <li><a href="./Battles/Battle%20%2341/%23270.%20Snowflake/">#270. Snowflake</a> (201 Characters)</li>
 <li><a href="./Battles/Battle%20%2341/%23271.%20Christmas%20Stocking/">#271. Christmas Stocking</a> (271 Characters)</li>
-<li><a href="./Battles/Battle%20%2341/%23272.%20Snow%20Globe/">#272. Snow Globe</a> (282 Characters)</li>
+<li><a href="./Battles/Battle%20%2341/%23272.%20Snow%20Globe/">#272. Snow Globe</a> (281 Characters)</li>
 </ul>
 </details>
 </li>

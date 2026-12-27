@@ -6,12 +6,12 @@
   "battleId": "41",
   "battleGroup": "Battle #41",
   "challengeLabel": "#272. Snow Globe",
-  "battleTotalChallenges": 3,
-  "battleStatus": "unfinished",
+  "battleTotalChallenges": null,
+  "battleStatus": null,
   "dailyDateIso": null,
   "dailyDateLabel": null,
-  "submittedAt": "2026-12-27T14:08:22.509Z",
-  "score": 627.21,
+  "submittedAt": "2026-12-27T16:30:15.156Z",
+  "score": 627.47,
   "matchPct": 100,
-  "characterCount": 282
+  "characterCount": 281
 }
