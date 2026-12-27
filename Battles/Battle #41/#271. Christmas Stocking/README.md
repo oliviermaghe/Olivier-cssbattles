@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/271>
 ## Code
 
 ```html
-<img><style>&{margin:40 175 55%95;border:5vw solid;border-radius:9q;color:F8F9FA;background:image(#C93D47)top/25vw 3cm space#AACEBF;>*{margin:110-100-200-5;border-radius:0 63q 63q 70q;border-right:48q solid;background:#C93D47;*{padding:22;margin:-74 28;box-shadow:-10q -10q;rotate:45deg
+<img><style>&{margin:40 175 55%95;border:5vw solid;border-radius:9q;color:F8F9FA;&,>*{background:image(#C93D47)top/111%3cm space#AACEBF}>*{margin:110-100-200-5;border-radius:0 63q 63q 70q;border-right:48q solid;*{padding:22;margin:-74 28;box-shadow:-10q -10q;rotate:45deg
 ```
