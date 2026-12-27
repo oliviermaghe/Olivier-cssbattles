@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/272>
 ## Code
 
 ```html
-<style>&{zoom:10;background:radial-gradient(25%1px,#4D4C69,100%,#73729C)0-18q;*{margin:14 19;border-radius:9in;color:F8FAFC;box-shadow:3px -6px,-3px -6px,6px 0,-6px 0,0 22px 0 19px,0 0 0 9in#BAE6FD;border-image:radial-gradient(#58A475 99%,#0000 0)1%/100%50%0/5px 2.5px 3px;clip-path:circle(10px
+<style>&{zoom:10;background:radial-gradient(25%1px,#4D4C69,100%,#73729C)0-18q;*{margin:14 19;border-radius:9in;color:F8FAFC;box-shadow:3px -6px,-3px -6px,6px 0,-6px 0,0 22px 0 19px,0 0 0 9in#BAE6FD;border-image:radial-gradient(#58A475 78%,#0000 0)9/100%50%0/86q 9mm 3px;clip-path:circle(10px
 ```
