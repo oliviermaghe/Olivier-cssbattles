@@ -22,24 +22,5 @@ Challenge: <https://cssbattle.dev/play/fWV5KsLdlFeVicMOkV4Z>
 ## Code
 
 ```html
-<p>
-<style>
-* {
-  background: #DCE8E4;
-  margin: 170 90 90;
-  border-radius: 9em;
-  color: D4AF89;
-  box-shadow: inset 0 1in, var(--a,0 -5pc);
-  * {
-    rotate: 90deg;
-    color: 5B2A86;
-    margin: -40 40 40 -40;
-p {
-  margin: 0 50 0 130;
-  height: 40;
-  font: 0%a;
-  color: #D4AF89;
-  --a:-5pc 5pc;
-}
-</style>
+<p><style>*{background:#DCE8E4;height:40;margin:170 90;border-radius:9lh;color:D4AF89;box-shadow:inset 0 1in,-.01em -5pc}&>*{rotate:90deg;color:5B2A86;margin:-40 40 40-40}p{margin:0 50 0 130;font:500pc/0 a
 ```
