@@ -31,7 +31,7 @@ _+ means this battle may receive more targets._
 </li>
 </ul>
 
-### Daily Targets (197)
+### Daily Targets (198)
 
 <ul>
 <li>
@@ -256,7 +256,7 @@ _+ means this battle may receive more targets._
 </li>
 <li>
 <details>
-<summary><strong>December 2026 (25/27+)</strong></summary>
+<summary><strong>December 2026 (26/28+)</strong></summary>
 
 <ul>
 <li><a href="./Daily%20Targets/2026-12-01/">Dec 1, 2026</a> (108 Characters)</li>
@@ -284,6 +284,7 @@ _+ means this battle may receive more targets._
 <li><a href="./Daily%20Targets/2026-12-24/">Dec 24, 2026</a> (152 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-25/">Dec 25, 2026</a> (162 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-27/">Dec 27, 2026</a> (170 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-28/">Dec 28, 2026</a> (271 Characters)</li>
 </ul>
 </details>
 </li>
