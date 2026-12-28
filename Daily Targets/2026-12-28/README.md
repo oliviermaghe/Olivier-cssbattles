@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/pAjVEyTVVVErLlFXUVcL>
 ## Code
 
 ```html
-<style>*{margin:-230-205;*{rotate:45deg;scale:.2;outline:48mm dotted#b5df4d;outline-offset:-555q}background:radial-gradient(#f2fbcf 15%,#0000 0),9%/29%29%radial-gradient(#6a9a3b 20%,#19262f 0
+<dl><p><style>*{height:52;width:52;border-radius:1in;background:#19262f;color:6a9a3b;box-shadow:inset 0 1in#f2fbcf,53Q 0 0-2vw#b5df4d,25vw 0 0-4vw,53Q 53Q 0-4vw;offset:ray(0deg
 ```
