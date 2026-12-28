@@ -22,19 +22,5 @@ Challenge: <https://cssbattle.dev/play/pAjVEyTVVVErLlFXUVcL>
 ## Code
 
 ```html
-<style>
-& {
-  rotate: 45deg;
-  scale: 0.5;
-  margin: 43 93;
-  background: #19262f;
-  border: 77Q dotted #b5df4d;
-  * {
-    margin: -180;
-    background:
-      radial-gradient(#f2fbcf 55Q, transparent 0),
-      50% / 33% 33% radial-gradient(#6a9a3b 20%, transparent 0);
-  }
-}
-</style>
+<style>*{margin:-230-205;*{rotate:45deg;scale:.2;outline:48mm dotted#b5df4d;outline-offset:-555q}background:radial-gradient(#f2fbcf 15%,#0000 0),9%/29%29%radial-gradient(#6a9a3b 20%,#19262f 0
 ```

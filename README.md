@@ -284,7 +284,7 @@ _+ means this battle may receive more targets._
 <li><a href="./Daily%20Targets/2026-12-24/">Dec 24, 2026</a> (152 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-25/">Dec 25, 2026</a> (162 Characters)</li>
 <li><a href="./Daily%20Targets/2026-12-27/">Dec 27, 2026</a> (170 Characters)</li>
-<li><a href="./Daily%20Targets/2026-12-28/">Dec 28, 2026</a> (283 Characters)</li>
+<li><a href="./Daily%20Targets/2026-12-28/">Dec 28, 2026</a> (191 Characters)</li>
 </ul>
 </details>
 </li>
