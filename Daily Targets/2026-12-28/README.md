@@ -25,13 +25,14 @@ Challenge: <https://cssbattle.dev/play/pAjVEyTVVVErLlFXUVcL>
 <style>
 & {
   rotate: 45deg;
-  margin: 97 147;
+  scale: 0.5;
+  margin: 43 93;
   background: #19262f;
-  border: 36px dotted #b5df4d;
+  border: 77Q dotted #b5df4d;
   * {
-    margin: -90;
+    margin: -180;
     background:
-      radial-gradient(#f2fbcf 26px, transparent 0),
+      radial-gradient(#f2fbcf 55Q, transparent 0),
       50% / 33% 33% radial-gradient(#6a9a3b 20%, transparent 0);
   }
 }
