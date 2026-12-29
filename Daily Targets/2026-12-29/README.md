@@ -22,5 +22,5 @@ Challenge: <https://cssbattle.dev/play/RnGF3PGoJ6cU5pXl501D>
 ## Code
 
 ```html
-<p><style>p{color:CB6182}*{background:#1d1436;border:6vw solid;color:#61e8c4;margin:40 90;padding:14;*{margin:-2;scale:-1;color:F7F4FF}border-shape:shape(from top,arc to right of 50%large
+<p><style>p{color:CB6182}*{background:#1D1436;border:6vw solid;color:#61E8C4;margin:40 90;padding:14;*{margin:-2;scale:-1;color:F7F4FF}border-shape:shape(from top,arc to 100%of 50%large
 ```
