@@ -298,7 +298,7 @@ _+ means this battle may receive more targets._
 <summary><strong>January 2027 (1/1+)</strong></summary>
 
 <ul>
-<li><a href="./Daily%20Targets/2027-01-01/">Jan 1, 2027</a> (168 Characters)</li>
+<li><a href="./Daily%20Targets/2027-01-01/">Jan 1, 2027</a> (137 Characters)</li>
 </ul>
 </details>
 </li>
