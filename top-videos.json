@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T02:11:48.346Z",
+  "updatedAt": "2027-01-01T02:13:29.765Z",
   "videos": {
+    "cF2b9lCyA39qeFMY80Bo": {
+      "date": "2026-12-31",
+      "videoId": "arpez1fGkLY",
+      "url": "https://youtu.be/arpez1fGkLY",
+      "title": "December 31, 2026: Mirrored Drops, 169 chars by Evan Liomain – CSS Battle decoded",
+      "author": "Evan Liomain",
+      "chars": 169
+    },
     "cU7agbqpGoBslUfvEleI": {
       "date": "2026-12-30",
       "videoId": "lJk6CzZxnqI",
