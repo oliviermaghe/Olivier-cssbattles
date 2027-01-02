@@ -31,7 +31,7 @@ _+ means this battle may receive more targets._
 </li>
 </ul>
 
-### Daily Targets (204)
+### Daily Targets (205)
 
 <ul>
 <li>
@@ -295,10 +295,11 @@ _+ means this battle may receive more targets._
 </li>
 <li>
 <details>
-<summary><strong>January 2027 (1/1+)</strong></summary>
+<summary><strong>January 2027 (2/2+)</strong></summary>
 
 <ul>
 <li><a href="./Daily%20Targets/2027-01-01/">Jan 1, 2027</a> (137 Characters)</li>
+<li><a href="./Daily%20Targets/2027-01-02/">Jan 2, 2027</a> (191 Characters)</li>
 </ul>
 </details>
 </li>
