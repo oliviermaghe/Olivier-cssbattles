@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T02:13:29.765Z",
+  "updatedAt": "2027-01-02T02:12:56.300Z",
   "videos": {
+    "MskL3ZGjGP6iItRH5qUB": {
+      "date": "2027-01-01",
+      "videoId": "T0nfYZojCcU",
+      "url": "https://youtu.be/T0nfYZojCcU",
+      "title": "January 1, 2027: Sliced Circles, 115 chars by Evan Liomain – CSS Battle decoded",
+      "author": "Evan Liomain",
+      "chars": 115
+    },
     "cF2b9lCyA39qeFMY80Bo": {
       "date": "2026-12-31",
       "videoId": "arpez1fGkLY",
